@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "UMUD Challenge: muscle architecture blend"
+license: GPL-3.0-only
+authors:
+  - name: "Manmeet Singh Lailar"
+version: 0.1.0

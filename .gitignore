@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pt
+*.csv
+weights/
+images/
+.env
+access_token
+kaggle.json

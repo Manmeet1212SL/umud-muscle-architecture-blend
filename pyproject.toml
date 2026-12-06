@@ -1,0 +1,14 @@
+[project]
+name = "umud-blend"
+version = "0.1.0"
+description = "Pennation angle, fascicle length and muscle thickness from B-mode ultrasound (UMUD Challenge)"
+requires-python = ">=3.12"
+license = "GPL-3.0-only"
+dependencies = ["torch", "segmentation-models-pytorch", "timm", "opencv-python-headless", "rapidocr-onnxruntime", "numpy", "pandas", "scipy"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,2 @@
+358eb8bf04bd833868fc3bece9cb6375af508e020906b45d4d6e363367fc1e14  umud_weights_eff.zip
+dbb4da26f8bd132d9a41460865ef87d3f7cda18b09b3587d636bf3305c8002ba  umud_weights_r34.zip

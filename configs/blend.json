@@ -1,0 +1,20 @@
+{
+  "chain": {
+    "quad": {"watehell": 0.35, "eason": 0.245, "mawra": 0.30},
+    "consensus": {
+      "pa_deg": {"gate4": 0.48, "gate3": 0.43, "gate2": 0.09},
+      "fl_mm": {"gate4": 0.05, "gate3": 0.74, "gate2": 0.21},
+      "mt_mm": {"gate4": 0.0, "gate3": 0.94, "gate2": 0.06}
+    },
+    "mix": {
+      "fine_tuned": {"pa_deg": 0.35, "fl_mm": 0.20, "mt_mm": 0.75},
+      "asym_penta": {"pa_deg": 0.40, "fl_mm": 0.30, "mt_mm": 0.60},
+      "v4_sub25": {"pa_deg": 0.30, "fl_mm": 0.15, "mt_mm": 0.85}
+    },
+    "v4_fl_clamp_mm": 15.0,
+    "gate5_fl_max_mm": 120.0
+  },
+  "constants": {"fl_scale": 1.007489, "mt_add_mm": 0.2, "pa_add_deg": 0.75},
+  "ours_weight": 0.41,
+  "notes": "chain: the steps and weights of the commands that built the submitted file (README, Method). quad was 0.35 watehell + 0.245 easonyanyan + 0.105 dreaddevelopment + 0.30 mawra. easonyanyan and mawra are rebuilt from public networks (src/umud_blend/eason.py, mawra_dual.py), dreaddevelopment (a pasted table) is left out and the rest is used in its submitted ratio, rescaled. fl_scale is 1.015 x 0.9926. The submitted file also pulled PA/FL 25% toward the median of consecutive similar rows in file-name order; removed as input-order dependent. All values are global."
+}

@@ -1,0 +1,18 @@
+{
+  "RAW_DATA_DIR": "./data/raw/",
+  "TEST_IMAGES_DIR": "./data/raw/test_images/",
+  "MODEL_DIR": "./WEIGHTS/",
+  "MODEL_SUBDIRS": {
+    "r34": "./WEIGHTS/r34/",
+    "eff": "./WEIGHTS/eff/",
+    "ref": "./WEIGHTS/ref/",
+    "prvsiyan": "./WEIGHTS/prvsiyan/"
+  },
+  "MEMBERS_DIR": "./members/",
+  "PUBLIC_MEMBER_BUILD_CSV": "./final_A.csv",
+  "PUBLIC_MEMBER_LAYOUT_CSV": "./test_layout.csv",
+  "BLEND_CONFIG": "./configs/blend.json",
+  "SUBMISSION_DIR": "./submissions/",
+  "SUBMISSION_FILE": "./submissions/submission.csv",
+  "NOTE": "Paths are relative to the repository root. Weights are not redistributed (see THIRD_PARTY_NOTICES.md and MODEL_SUMMARY.md). The commands in entry_points.md take these paths as arguments; the code does not read this file."
+}
